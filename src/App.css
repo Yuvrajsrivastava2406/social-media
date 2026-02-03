@@ -1,0 +1,67 @@
+body{
+  background-color: #000000;
+  color: #ffffff;
+}
+:root{
+  --input-bg-color: #121212;
+  --btn-bg-color: #3797ef;
+  --second-bg: #121212;
+  --border-color:#27272a;
+}
+.inputBox{
+  display: flex;
+  border-radius: 5px;
+  background-color: var(--input-bg-color);
+  margin-bottom: 10px;
+  border:1px solid var(--border-color);
+  width: 100%;
+  padding: 10px;
+}
+.inputBox input{
+  flex:1;
+  background-color: transparent;
+  border-radius: 5px;
+  border:none;
+  padding: 10px;
+  outline: none;
+}
+.btnNormal{
+  background-color: var(--btn-bg-color);
+  color: #ffffff;
+  padding: 10px;
+  border:none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.topUsers::-webkit-scrollbar{
+  display: none;
+  
+}
+.posts{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap:5px;
+}
+.inputBox textarea{
+  flex:1;
+  border-radius: 5px;
+  background-color: transparent;
+  margin-bottom: 10px;
+  border:none;
+  min-height: 40vh;
+  resize: vertical;
+  padding:10px;
+  width: 100%;
+  outline: none;
+
+}
+.posts{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 5px;
+  padding: 0px 5px;
+  place-items: center;
+}
+
+
